@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "vsl-script-writing": {
+      "commit": "b57ca81df4b2a6f70a90975bf80539b5e886c5da",
+      "computedHash": "26e8f0d27560546ab972c7c934170e2fd8c26b9f1ace823fe7ed16bb2677bdc1",
+      "skillPath": "plugins/vsl-script-writing/skills/vsl-script-writing/SKILL.md",
+      "source": "dmend3z/tribo-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
